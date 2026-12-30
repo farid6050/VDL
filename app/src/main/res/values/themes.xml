@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VDL" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/vdl_primary</item>
+        <item name="colorOnPrimary">@color/vdl_on_primary</item>
+        <item name="colorPrimaryContainer">@color/vdl_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/vdl_on_primary_container</item>
+        <item name="colorSecondary">@color/vdl_secondary</item>
+        <item name="colorOnSecondary">@color/vdl_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/vdl_secondary_container</item>
+        <item name="android:colorBackground">@color/vdl_bg</item>
+        <item name="colorSurface">@color/vdl_surface</item>
+        <item name="colorSurfaceVariant">@color/vdl_surface_elevated</item>
+        <item name="colorOutline">@color/vdl_stroke</item>
+        <item name="android:statusBarColor">@color/vdl_bg</item>
+        <item name="android:navigationBarColor">@color/vdl_bg</item>
+    </style>
+</resources>

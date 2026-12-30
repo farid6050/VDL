@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer soft ring / badge -->
+    <path
+        android:pathData="M54,23 C71.12,23 85,36.88 85,54 C85,71.12 71.12,85 54,85 C36.88,85 23,71.12 23,54 C23,36.88 36.88,23 54,23 Z"
+        android:strokeWidth="2.4"
+        android:fillColor="#1AFFFFFF">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="85"
+                android:endY="85"
+                android:startX="23"
+                android:startY="23"
+                android:type="linear">
+                <item
+                    android:color="#FF38BDF8"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF818CF8"
+                    android:offset="0.5" />
+                <item
+                    android:color="#FFC084FC"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle play triangle watermark in upper center -->
+    <path
+        android:fillColor="#26FFFFFF"
+        android:pathData="M45,35 L68,48.5 L45,62 Z" />
+
+    <!-- Crisp Download Arrow Stem + Head -->
+    <path
+        android:pathData="M50,33 L58,33 L58,52 L66.5,52 L54,66.5 L41.5,52 L50,52 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54"
+                android:endY="67"
+                android:startX="54"
+                android:startY="33"
+                android:type="linear">
+                <item
+                    android:color="#FFFFFFFF"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FFE0F2FE"
+                    android:offset="0.6" />
+                <item
+                    android:color="#FF38BDF8"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sleek Download Tray Base -->
+    <path
+        android:pathData="M37,69 L41,69 L41,72.5 L67,72.5 L67,69 L71,69 L71,74.5 C71,76.16 69.66,77.5 68,77.5 L40,77.5 C38.34,77.5 37,76.16 37,74.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="71"
+                android:endY="74"
+                android:startX="37"
+                android:startY="74"
+                android:type="linear">
+                <item
+                    android:color="#FF38BDF8"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF818CF8"
+                    android:offset="0.5" />
+                <item
+                    android:color="#FFC084FC"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
